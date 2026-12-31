@@ -1,0 +1,20 @@
+{
+  "name": "আমার কার্টুন স্টুডিও",
+  "short_name": "কার্টুন স্টুডিও",
+  "description": "বাংলা কার্টুন ও মোশন ভিডিও স্টুডিও — অফলাইনে চলে, একদম ফ্রি PWA।",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#071216",
+  "theme_color": "#14b8a6",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
